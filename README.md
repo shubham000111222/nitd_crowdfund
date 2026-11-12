@@ -69,7 +69,7 @@ Tracks all donation transactions
 
 ## 🙋 Author
 
-- ***Souvik Das***
+- ***Shubham Kumar***
 - B.Tech CSE, NIT Delhi
 - [LinkedIn](https://linkedin.com/in/souvik-das-234ab9338/)
 
